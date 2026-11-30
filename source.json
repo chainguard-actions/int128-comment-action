@@ -4,8 +4,13 @@
   "version": "v1.79.0",
   "commit_sha": "57130c0b08c149c4ba778ea2dbf5d9e2ac5d1917",
   "url": "https://github.com/int128/comment-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/int128/comment-action/v1.79.0/sha256-1754d2cad748237fa891eca21af9f59e58508ec0ae52a57b471ba95c6203b903.tar.gz",
+    "sha256": "1754d2cad748237fa891eca21af9f59e58508ec0ae52a57b471ba95c6203b903",
+    "size_bytes": 1257624
+  }
 }
