@@ -26,6 +26,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.79.0 | [`v1.79.0`](https://github.com/chainguard-actions/int128-comment-action/tree/v1.79.0) | [`57130c0`](https://github.com/int128/comment-action/commit/57130c0b08c149c4ba778ea2dbf5d9e2ac5d1917) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-comment-action/blob/v1.79.0/HARDENING.md) |
 | v1.80.0 | [`v1.80.0`](https://github.com/chainguard-actions/int128-comment-action/tree/v1.80.0) | [`304df51`](https://github.com/int128/comment-action/commit/304df51b76a99f2ba948f8d780d789b5ecc22893) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-comment-action/blob/v1.80.0/HARDENING.md) |
 | v1.81.0 | [`v1.81.0`](https://github.com/chainguard-actions/int128-comment-action/tree/v1.81.0) | [`f48c228`](https://github.com/int128/comment-action/commit/f48c228ccb7b328203774301f738243579d65e9c) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-comment-action/blob/v1.81.0/HARDENING.md) |
+| v1.82.0 | [`v1.82.0`](https://github.com/chainguard-actions/int128-comment-action/tree/v1.82.0) | [`6c76081`](https://github.com/int128/comment-action/commit/6c76081407e6dd66b6290092bca53bc0e522eab6) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-comment-action/blob/v1.82.0/HARDENING.md) |
 
 ## Privacy
 
